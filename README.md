@@ -1,2 +1,1 @@
-# NNPTUD
-Tran Dat
+Trần Đạt - 2280600642
